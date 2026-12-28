@@ -71,7 +71,7 @@ export const WordGrid = ({ language, words, wordStates, showAll }: WordGridProps
 
         window.addEventListener('resize', debouncedHandleResize)
         return () => window.removeEventListener('resize', debouncedHandleResize);
-    });
+    }, []);
 
     // Retrieve the last element with class 'Letter' which is a single symbol for the guessed words.
     // If 'null' then this is the first draw and we will just use the default 100% zoom values.
